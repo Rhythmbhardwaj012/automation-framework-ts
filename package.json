@@ -1,0 +1,29 @@
+{
+  "name": "orangehrm-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:all": "playwright test",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:add-employee": "playwright test tests/addEmployee.spec.ts",
+    "test:search-employee": "playwright test tests/searchEmployee.spec.ts",
+    "test:pim": "playwright test tests/addEmployee.spec.ts tests/searchEmployee.spec.ts",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:trace": "playwright test --trace on",
+    "test:report": "playwright show-report",
+    "playwright:install": "npx playwright install",
+    "playwright:install:deps": "npx playwright install-deps"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "allure-playwright": "^3.9.0"
+  }
+}
